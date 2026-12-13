@@ -1,0 +1,14 @@
+jobs/
+venv/
+.venv/
+**/__pycache__/
+*.pyc
+.git/
+.env
+.env.*
+*.sql
+*.pem
+*.ppk
+*.key
+media/
+.vscode/
